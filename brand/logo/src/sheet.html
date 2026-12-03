@@ -1,0 +1,37 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Mona;src:url(../../fonts/MonaSans-Variable.woff2) format("woff2");font-weight:200 900;font-stretch:75% 125%}
+*{box-sizing:border-box;margin:0}body{width:2400px;background:#E9EBEA;font:400 26px/1.4 Mona,sans-serif;color:#1C1F22;padding:110px}
+h1{font-weight:500;font-size:64px;letter-spacing:-.02em}p.s{color:#4A5056;margin-top:10px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-top:70px}.card{border-radius:10px;overflow:hidden;position:relative;height:560px;display:grid;place-items:center}
+.l{background:#F6F7F6}.d{background:#1C1F22}.g{background:#E2542B}
+.cap{position:absolute;left:28px;bottom:22px;font-size:22px;color:#4A5056}.d .cap{color:#9AA0A6}.g .cap{color:#1C1F22}
+.row{display:flex;gap:40px;margin-top:40px}.row .card{flex:1;height:420px}
+.small{display:flex;align-items:flex-end;gap:60px;padding:40px;background:#F6F7F6;border-radius:10px;margin-top:40px}
+.small div{display:flex;flex-direction:column;gap:14px;align-items:flex-start;font-size:20px;color:#4A5056}
+.cs{position:relative;display:inline-block}.cs .box{position:absolute;border:3px dashed #E2542B}
+</style></head><body>
+<h1>noa · Fused 4</h1><p class="s">Primary logo: the four-lobe symbol (fused) with the Mona Sans Expanded wordmark. Graphite #1C1F22 on mineral grey #E9EBEA.</p>
+<div class="grid">
+ <div class="card l"><img src="../noa-logo.svg" style="width:820px"><span class="cap">Primary, graphite</span></div>
+ <div class="card d"><img src="../noa-logo-white.svg" style="width:820px"><span class="cap">Reversed, white</span></div>
+</div>
+<div class="row">
+ <div class="card l"><img src="../noa-symbol.svg" style="height:250px"><span class="cap">Symbol</span></div>
+ <div class="card d"><img src="../noa-symbol-white.svg" style="height:250px"><span class="cap">Symbol reversed</span></div>
+ <div class="card l"><img src="../icons/app-icon-1024.png" style="height:300px;border-radius:66px"><span class="cap">App icon</span></div>
+ <div class="card l"><img src="../noa-wordmark.svg" style="width:380px"><span class="cap">Wordmark only</span></div>
+</div>
+<div class="small">
+ <div><img src="../noa-logo.svg" style="width:72px">Logo at 72 px, minimum</div>
+ <div><img src="../noa-logo.svg" style="width:140px">140 px</div>
+ <div><img src="../noa-logo.svg" style="width:260px">260 px</div>
+ <div><img src="../icons/favicon-16.png" style="width:16px;image-rendering:auto">Favicon 16</div>
+ <div><img src="../icons/favicon-32.png" style="width:32px">32</div>
+ <div><img src="../icons/favicon-48.png" style="width:48px">48</div>
+ <div style="margin-left:auto"><span class="cs" id="cs"><img id="csimg" src="../noa-logo.svg" style="width:700px;display:block"><span class="box" id="csbox"></span></span>Clear space: half the x-height (½ x) on every side</div>
+</div>
+<script>
+const im=document.getElementById('csimg'), bx=document.getElementById('csbox');
+im.onload=()=>{const h=im.getBoundingClientRect().height, x=h*543/553*0.5; Object.assign(bx.style,{left:-x+'px',top:-x+'px',right:-x+'px',bottom:-x+'px'}); document.getElementById('cs').style.margin=x+'px';};
+</script>
+</body></html>
